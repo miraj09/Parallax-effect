@@ -110,7 +110,7 @@ function DecorImg({
       alt={alt}
       aria-hidden="true"
       style={{ x, y }}
-      className={`pointer-events-none absolute z-0 rounded-full object-cover ${className}`}
+      className={`pointer-events-none absolute z-0 object-contain ${className}`}
     />
   );
 }
@@ -151,12 +151,12 @@ function Hero() {
   return (
     <section ref={p.ref} className="relative overflow-hidden">
       {/* Scattered decor — multiple items at varied positions & speeds like the reference */}
-      <DecorImg src={decor.chilli} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[2%] top-[4%] hidden w-28 opacity-90 lg:block" />
-      <DecorImg src={decor.basil} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[5%] top-[8%] hidden w-24 opacity-80 lg:block" />
-      <DecorImg src={decor.anise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[12%] left-[38%] hidden w-18 opacity-70 lg:block" />
-      <DecorImg src={decor.chilli} alt="" y={p.decorReverse} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="bottom-[6%] right-[12%] hidden w-14 rotate-45 opacity-60 lg:block" />
-      <DecorImg src={decor.anise} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[12%] top-[55%] hidden w-12 opacity-50 lg:block" />
-      <DecorImg src={decor.basil} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[18%] top-[65%] hidden w-16 -rotate-12 opacity-60 lg:block" />
+      <DecorImg src={decor.chilli} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[2%] top-[4%] hidden w-24 opacity-90 lg:block" />
+      <DecorImg src={decor.mint} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[5%] top-[8%] hidden w-24 opacity-85 lg:block" />
+      <DecorImg src={decor.cinnamonAnise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[12%] left-[38%] hidden w-20 opacity-80 lg:block" />
+      <DecorImg src={decor.bellPepper} alt="" y={p.decorReverse} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="bottom-[6%] right-[12%] hidden w-20 rotate-12 opacity-80 lg:block" />
+      <DecorImg src={decor.blackPepper} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[12%] top-[55%] hidden w-16 opacity-75 lg:block" />
+      <DecorImg src={decor.scallions} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[18%] top-[65%] hidden w-18 -rotate-12 opacity-75 lg:block" />
 
       <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-10 px-6 pb-16 pt-10 lg:grid-cols-2 lg:px-10 lg:pt-14">
         <motion.div style={{ y: p.text }}>
@@ -181,14 +181,14 @@ function Hero() {
           <img
             src={hero.bowlImage}
             alt={hero.bowlAlt}
-            className="aspect-square w-full rounded-full object-cover shadow-2xl shadow-black/10"
+            className="aspect-square w-full object-contain drop-shadow-[0_22px_30px_rgba(0,0,0,0.16)]"
           />
-          {/* Small basil attached to the bowl so it travels with it */}
+          {/* Small mint leaf attached to the plate so it travels with it */}
           <img
-            src={decor.basil}
+            src={decor.mint}
             alt=""
             aria-hidden="true"
-            className="absolute -bottom-4 -left-6 w-20 rounded-full object-cover shadow-lg"
+            className="absolute -bottom-4 -left-6 w-20 object-contain drop-shadow-lg"
           />
         </motion.div>
       </div>
@@ -208,12 +208,12 @@ function Menu() {
   return (
     <section id="menu" ref={p.ref} className="relative overflow-hidden py-14">
       {/* Rich scattered decor like the reference — ingredients everywhere */}
-      <DecorImg src={decor.anise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[4%] top-[2%] hidden w-24 opacity-80 lg:block" />
-      <DecorImg src={decor.chilli} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[8%] left-[3%] hidden w-28 opacity-85 lg:block" />
-      <DecorImg src={decor.basil} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[14%] top-[8%] hidden w-18 opacity-70 lg:block" />
-      <DecorImg src={decor.chilli} alt="" y={p.decorReverse} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[3%] top-[45%] hidden w-20 -rotate-30 opacity-60 lg:block" />
-      <DecorImg src={decor.anise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="bottom-[4%] right-[20%] hidden w-14 opacity-50 lg:block" />
-      <DecorImg src={decor.basil} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[15%] left-[8%] hidden w-16 rotate-12 opacity-55 lg:block" />
+      <DecorImg src={decor.lobster} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[4%] top-[2%] hidden w-28 opacity-85 lg:block" />
+      <DecorImg src={decor.chilli} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[8%] left-[3%] hidden w-24 opacity-85 lg:block" />
+      <DecorImg src={decor.peas} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[14%] top-[8%] hidden w-20 opacity-80 lg:block" />
+      <DecorImg src={decor.shrimp} alt="" y={p.decorReverse} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[3%] top-[45%] hidden w-20 -rotate-12 opacity-75 lg:block" />
+      <DecorImg src={decor.cloves} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="bottom-[18%] right-[20%] hidden w-16 opacity-70 lg:block" />
+      <DecorImg src={decor.cilantro} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[15%] left-[8%] hidden w-18 rotate-12 opacity-75 lg:block" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
         <motion.div style={{ y: p.text }} className="text-center">
@@ -254,7 +254,7 @@ function Menu() {
                     <img
                       src={dish.image}
                       alt={dish.name}
-                      className={`mx-auto aspect-square w-full rounded-full object-cover shadow-xl shadow-black/10 ${
+                      className={`mx-auto aspect-square w-full object-contain drop-shadow-[0_18px_24px_rgba(0,0,0,0.14)] ${
                         isCenter ? 'max-w-[320px]' : 'max-w-[300px]'
                       }`}
                     />
@@ -305,19 +305,19 @@ function Testimonials() {
   return (
     <section ref={p.ref} className="relative overflow-hidden py-14">
       {/* Scattered decor */}
-      <DecorImg src={decor.anise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[4%] top-[5%] hidden w-22 opacity-80 lg:block" />
-      <DecorImg src={decor.chilli} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[10%] left-[36%] hidden w-20 opacity-70 lg:block" />
-      <DecorImg src={decor.basil} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="bottom-[6%] right-[28%] hidden w-18 opacity-65 lg:block" />
-      <DecorImg src={decor.chilli} alt="" y={p.decorReverse} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[5%] top-[60%] hidden w-16 rotate-90 opacity-55 lg:block" />
-      <DecorImg src={decor.anise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[2%] top-[10%] hidden w-14 opacity-50 lg:block" />
-      <DecorImg src={decor.basil} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[10%] top-[70%] hidden w-20 -rotate-45 opacity-60 lg:block" />
+      <DecorImg src={decor.cinnamonAnise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[4%] top-[5%] hidden w-24 opacity-85 lg:block" />
+      <DecorImg src={decor.bellPepper} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[10%] left-[36%] hidden w-22 opacity-80 lg:block" />
+      <DecorImg src={decor.mint} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="bottom-[12%] right-[28%] hidden w-20 opacity-80 lg:block" />
+      <DecorImg src={decor.spiceMix} alt="" y={p.decorReverse} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[5%] top-[60%] hidden w-18 opacity-75 lg:block" />
+      <DecorImg src={decor.blackPepper} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[2%] top-[10%] hidden w-16 opacity-70 lg:block" />
+      <DecorImg src={decor.wholeSpices} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[10%] top-[70%] hidden w-22 -rotate-12 opacity-75 lg:block" />
 
       <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-14 px-6 lg:grid-cols-2 lg:px-10">
         <motion.div style={{ y: p.food, rotate: p.foodRotate }} className="relative mx-auto w-full max-w-[470px]">
           <img
             src={testimonialSection.bowlImage}
             alt={testimonialSection.bowlAlt}
-            className="aspect-square w-full rounded-full object-cover shadow-2xl shadow-black/10"
+            className="aspect-square w-full object-contain drop-shadow-[0_22px_30px_rgba(0,0,0,0.16)]"
           />
         </motion.div>
 
@@ -387,12 +387,12 @@ function Newsletter() {
   return (
     <section id="newsletter" ref={p.ref} className="relative overflow-hidden py-14">
       {/* Scattered decor */}
-      <DecorImg src={decor.basil} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[8%] top-[6%] hidden w-22 opacity-80 lg:block" />
-      <DecorImg src={decor.anise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[10%] top-[3%] hidden w-18 opacity-70 lg:block" />
-      <DecorImg src={decor.chilli} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="bottom-[8%] right-[6%] hidden w-26 opacity-85 lg:block" />
-      <DecorImg src={decor.basil} alt="" y={p.decorReverse} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[12%] left-[15%] hidden w-16 rotate-30 opacity-55 lg:block" />
-      <DecorImg src={decor.anise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[3%] top-[50%] hidden w-14 opacity-50 lg:block" />
-      <DecorImg src={decor.chilli} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[20%] top-[65%] hidden w-18 -rotate-20 opacity-60 lg:block" />
+      <DecorImg src={decor.mint} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[8%] top-[6%] hidden w-24 opacity-85 lg:block" />
+      <DecorImg src={decor.cinnamonAnise} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[10%] top-[3%] hidden w-20 opacity-80 lg:block" />
+      <DecorImg src={decor.chilli} alt="" y={p.decorMed} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="bottom-[14%] right-[6%] hidden w-24 opacity-85 lg:block" />
+      <DecorImg src={decor.cilantro} alt="" y={p.decorReverse} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="bottom-[12%] left-[15%] hidden w-18 rotate-12 opacity-75 lg:block" />
+      <DecorImg src={decor.cloves} alt="" y={p.decorFast} progress={p.progress} reduceMotion={p.reduceMotion} from="left" className="left-[3%] top-[50%] hidden w-16 opacity-70 lg:block" />
+      <DecorImg src={decor.scallions} alt="" y={p.decorSlow} progress={p.progress} reduceMotion={p.reduceMotion} from="right" className="right-[20%] top-[65%] hidden w-18 -rotate-12 opacity-75 lg:block" />
 
       <motion.div style={{ y: p.text }} className="relative z-10 mx-auto max-w-3xl px-6 text-center">
         <h2 className="font-serif text-5xl font-bold tracking-tight text-neutral-950 lg:text-6xl">

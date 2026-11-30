@@ -29,8 +29,8 @@ export const hero = {
   paragraph:
     'Dumpling is a broad classification for a dish that consists of pieces of dough made from a variety of starch sources wrapped around a filling, or of dough with no filling.',
   button: 'Explore Now',
-  bowlImage: '/images/dumplings.jpg',
-  bowlAlt: 'A wooden bowl of pan-fried dumplings with chopsticks',
+  bowlImage: '/images/momos.png',
+  bowlAlt: 'A wooden plate of steamed momos with chili dipping sauce',
 };
 
 export const menu = {
@@ -49,43 +49,51 @@ export const menu = {
 /** The three plates shown under "Main Dish" are exactly the ones in the video. */
 export const dishes: Dish[] = [
   {
-    id: 'stirred-egg',
-    name: 'Stirred Egg',
+    id: 'steamed-momos',
+    name: 'Steamed Momos',
     description:
-      'This might be the most common Chinese family dish. The dish is easy to cook, try the stirred egg and sliced tomato.',
-    image: '/images/stirred-egg.jpg',
+      'Delicate hand-pleated dumplings topped with fresh scallions and served on a wooden plate with house red chili sauce.',
+    image: '/images/momos.png',
     tab: 'main',
   },
   {
-    id: 'kung-pao-chicken',
-    name: 'Kung Pao Chicken',
+    id: 'crispy-samosas',
+    name: 'Crispy Samosas',
     description:
-      "When temperatures plummet and you're craving something warm and cozy you can't go wrong with fluffy chicken, peanuts and dried chillies.",
-    image: '/images/kung-pao.jpg',
+      'Golden flaky pastry triangles filled with spiced vegetables, garnished with herbs and served alongside cool herb yogurt dip.',
+    image: '/images/samosas.png',
     tab: 'main',
   },
   {
-    id: 'sweet-pork-chops',
-    name: 'Sweet Pork Chops',
+    id: 'spring-rolls',
+    name: 'Spring Rolls',
     description:
-      'Sweet and sour dishes are popular among Chinese families. Although the ingredients and cooking methods vary, the taste is always delightful.',
-    image: '/images/sweet-pork.jpg',
+      'Crunchy golden-fried spring rolls tossed with fresh cilantro and paired with tangy sweet chili dipping sauce.',
+    image: '/images/spring-rolls.png',
     tab: 'main',
   },
   {
-    id: 'pan-fried-dumplings',
-    name: 'Pan-Fried Dumplings',
+    id: 'potato-wedges',
+    name: 'Spiced Potato Wedges',
     description:
-      'Golden, crisp-bottomed dumplings with a juicy filling, served with dark soy dipping sauce.',
-    image: '/images/dumplings.jpg',
+      'Oven-roasted seasoned potato wedges crisped to perfection with herbs and served around a creamy garlic dip.',
+    image: '/images/potato-wedges.png',
     tab: 'appetizers',
   },
   {
-    id: 'noodle-bowl',
-    name: 'Noodle Bowl',
+    id: 'appetizer-momos',
+    name: 'Steamed Momos',
     description:
-      'Slippery noodles tossed in a light sauce with tomato and fresh basil, twirled up with a fork.',
-    image: '/images/noodles.jpg',
+      'Delicate hand-pleated dumplings topped with fresh scallions and served with fiery house chili sauce.',
+    image: '/images/momos.png',
+    tab: 'appetizers',
+  },
+  {
+    id: 'appetizer-spring-rolls',
+    name: 'Spring Rolls',
+    description:
+      'Crunchy golden-fried spring rolls garnished with fresh herbs and served with sweet chili sauce.',
+    image: '/images/spring-rolls.png',
     tab: 'appetizers',
   },
 ];
@@ -120,8 +128,8 @@ export const testimonials: Testimonial[] = [
 export const testimonialSection = {
   heading: "Let's see what others say",
   subheading: 'Please serve yourself without any hesitation',
-  bowlImage: '/images/noodles.jpg',
-  bowlAlt: 'A large bowl of spaghetti with tomato sauce, basil and a fork',
+  bowlImage: '/images/potato-wedges.png',
+  bowlAlt: 'A plate of seasoned crispy potato wedges with creamy herb dip',
 };
 
 export const newsletter = {
@@ -166,7 +174,17 @@ export const footer = {
 
 /** Small decorative ingredient photos scattered around the sections. */
 export const decor = {
-  anise: '/images/decor-anise.jpg',
-  chilli: '/images/decor-chilli.jpg',
-  basil: '/images/decor-basil.jpg',
+  bellPepper: '/images/decor-bell-pepper.png',
+  blackPepper: '/images/decor-black-pepper.png',
+  chilli: '/images/decor-chilli.png',
+  cilantro: '/images/decor-cilantro.png',
+  cinnamonAnise: '/images/decor-cinnamon-anise.png',
+  cloves: '/images/decor-cloves.png',
+  lobster: '/images/decor-lobster.png',
+  mint: '/images/decor-mint.png',
+  peas: '/images/decor-peas.png',
+  scallions: '/images/decor-scallions.png',
+  shrimp: '/images/decor-shrimp.png',
+  spiceMix: '/images/decor-spice-mix.png',
+  wholeSpices: '/images/decor-whole-spices.png',
 };
