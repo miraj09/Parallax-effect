@@ -19,6 +19,7 @@ export type Dish = {
 
 export const site = {
   name: 'Nosh Bari',
+  logo: '/images/logo.png',
   tagline: 'Life is so endlessly delicious.',
   facebookUrl: 'https://web.facebook.com/profile.php?id=61595770297625',
   orderButton: 'Order Now',

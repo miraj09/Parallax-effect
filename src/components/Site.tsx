@@ -147,8 +147,12 @@ function Nav() {
   return (
     <header className="relative z-20 mx-auto w-full max-w-7xl px-6 pt-6 sm:pt-8 lg:px-10">
       <div className="flex items-center justify-between">
-        <a href="#" className="font-serif text-3xl font-bold tracking-tight text-neutral-950 sm:text-4xl">
-          {site.name}
+        <a href="#" className="inline-flex items-center">
+          <img
+            src={site.logo}
+            alt={site.name}
+            className="h-12 w-auto object-contain sm:h-14"
+          />
         </a>
         <nav className="hidden items-center gap-9 text-[15px] font-medium text-neutral-800 md:flex">
           {site.nav.map((item) => (
@@ -511,7 +515,13 @@ function Footer() {
     <footer className="mx-auto w-full max-w-7xl px-6 pb-16 pt-6 lg:px-10">
       <div className="grid grid-cols-1 gap-8 border-t border-neutral-200 pt-12 sm:grid-cols-3 sm:gap-10">
         <div>
-          <p className="font-serif text-3xl font-bold text-neutral-950">{site.name}</p>
+          <a href="#" className="inline-block">
+            <img
+              src={site.logo}
+              alt={site.name}
+              className="h-14 w-auto object-contain"
+            />
+          </a>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-neutral-500">
             {site.tagline}
           </p>
