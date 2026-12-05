@@ -14,12 +14,18 @@ export type Dish = {
   description: string;
   image: string;
   /** Which menu tab this dish belongs to. */
-  tab: 'appetizers' | 'main' | 'dessert';
+  tab: 'snacks';
 };
 
 export const site = {
-  name: 'luscious',
-  nav: ['Dumplings', 'Recipes', 'Food Menu', 'Order Now'],
+  name: 'Nosh Bari',
+  tagline: 'Life is so endlessly delicious.',
+  facebookUrl: 'https://web.facebook.com/profile.php?id=61595770297625',
+  orderButton: 'Order Now',
+  nav: [
+    { label: 'Snacks', href: '#menu' },
+    { label: 'Contact Us', href: '#contact' },
+  ],
 };
 
 export const hero = {
@@ -27,7 +33,7 @@ export const hero = {
   line2: 'Come join us.',
   bold: 'Life is so endlessly delicious.',
   paragraph:
-    'Dumpling is a broad classification for a dish that consists of pieces of dough made from a variety of starch sources wrapped around a filling, or of dough with no filling.',
+    'Freshly prepared homemade snacks crafted with rich spices and served warm — from crispy potato wedges and flaky samosas to steamed momos and crunchy spring rolls.',
   button: 'Explore Now',
   bowlImage: '/images/momos.png',
   bowlAlt: 'A wooden plate of steamed momos with chili dipping sauce',
@@ -36,65 +42,43 @@ export const hero = {
 export const menu = {
   heading: "What's on our Plate",
   subheading: 'Please serve yourself without any hesitation',
-  tabs: [
-    { id: 'appetizers', label: 'Appetizers' },
-    { id: 'main', label: 'Main Dish' },
-    { id: 'dessert', label: 'Dessert' },
-  ] as const,
+  tabs: [{ id: 'snacks', label: 'Snacks' }] as const,
   /** Shown when a tab has no dishes yet. */
-  emptyTabNote:
-    'Our dessert menu is on its way — for now, please enjoy the mains.',
+  emptyTabNote: 'More snacks are on the way soon.',
 };
 
-/** The three plates shown under "Main Dish" are exactly the ones in the video. */
 export const dishes: Dish[] = [
   {
-    id: 'steamed-momos',
-    name: 'Steamed Momos',
-    description:
-      'Delicate hand-pleated dumplings topped with fresh scallions and served on a wooden plate with house red chili sauce.',
-    image: '/images/momos.png',
-    tab: 'main',
-  },
-  {
-    id: 'crispy-samosas',
-    name: 'Crispy Samosas',
-    description:
-      'Golden flaky pastry triangles filled with spiced vegetables, garnished with herbs and served alongside cool herb yogurt dip.',
-    image: '/images/samosas.png',
-    tab: 'main',
-  },
-  {
-    id: 'spring-rolls',
-    name: 'Spring Rolls',
-    description:
-      'Crunchy golden-fried spring rolls tossed with fresh cilantro and paired with tangy sweet chili dipping sauce.',
-    image: '/images/spring-rolls.png',
-    tab: 'main',
-  },
-  {
     id: 'potato-wedges',
-    name: 'Spiced Potato Wedges',
+    name: 'Potato Wedges',
     description:
       'Oven-roasted seasoned potato wedges crisped to perfection with herbs and served around a creamy garlic dip.',
     image: '/images/potato-wedges.png',
-    tab: 'appetizers',
+    tab: 'snacks',
   },
   {
-    id: 'appetizer-momos',
-    name: 'Steamed Momos',
+    id: 'samosa',
+    name: 'Samosa',
     description:
-      'Delicate hand-pleated dumplings topped with fresh scallions and served with fiery house chili sauce.',
+      'Golden flaky pastry triangles filled with spiced vegetables, garnished with herbs and served alongside cool herb yogurt dip.',
+    image: '/images/samosas.png',
+    tab: 'snacks',
+  },
+  {
+    id: 'steamed-momo',
+    name: 'Steamed Momo',
+    description:
+      'Delicate hand-pleated dumplings topped with fresh scallions and served on a wooden plate with house red chili sauce.',
     image: '/images/momos.png',
-    tab: 'appetizers',
+    tab: 'snacks',
   },
   {
-    id: 'appetizer-spring-rolls',
-    name: 'Spring Rolls',
+    id: 'spring-roll',
+    name: 'Spring Roll',
     description:
-      'Crunchy golden-fried spring rolls garnished with fresh herbs and served with sweet chili sauce.',
+      'Crunchy golden-fried spring rolls tossed with fresh cilantro and paired with tangy sweet chili dipping sauce.',
     image: '/images/spring-rolls.png',
-    tab: 'appetizers',
+    tab: 'snacks',
   },
 ];
 
@@ -142,34 +126,20 @@ export const newsletter = {
 };
 
 export const footer = {
-  columns: [
-    {
-      heading: 'Get Cooking',
-      links: [
-        'Easy Asian Takeout',
-        'Recipe Gallery',
-        'Ingredients Guide',
-        'Weekly Meal Plans',
-        'Penang Tour',
-        'Conversion Tool',
-      ],
-    },
-    {
-      heading: 'Information',
-      links: [
-        'About',
-        'Disclosure',
-        'Privacy Policy',
-        'Giveaway Rules',
-        'Giveaway Winners',
-        'Contact',
-      ],
-    },
-    {
-      heading: 'Follow Us',
-      links: ['RSS Feeds', 'Facebook', 'Instagram', 'Pinterest'],
-    },
-  ],
+  contact: {
+    heading: 'Contact Us',
+    phone: '01748198724',
+    address: 'House 46, Road: 19, Sector: 14, Uttara, Dhaka',
+  },
+  followUs: {
+    heading: 'Follow Us',
+    links: [
+      {
+        label: 'Facebook',
+        href: 'https://web.facebook.com/profile.php?id=61595770297625',
+      },
+    ],
+  },
 };
 
 /** Small decorative ingredient photos scattered around the sections. */
